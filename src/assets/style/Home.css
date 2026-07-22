@@ -1,0 +1,71 @@
+/* ---------- Full Screen Page Shell ---------- */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #05040a;
+}
+
+.dragon-page {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #05040a;
+  user-select: none;
+  isolation: isolate;
+}
+
+/* ---------- Fullscreen Canvas ---------- */
+
+.dragon-canvas-fullscreen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  z-index: 1;
+  cursor: crosshair;
+  background: transparent;
+}
+
+/* ---------- Floating HUD / Footer ---------- */
+
+.dragon-hud-footer {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  text-align: center;
+  pointer-events: none;
+  background: transparent;
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.dragon-title {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: clamp(1.4rem, 2.8vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  margin: 0;
+  text-shadow:
+    0 0 12px rgba(255, 255, 255, 0.5),
+    0 0 24px rgba(247, 47, 25, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dragon-emoji {
+  font-size: 1.1em;
+}
